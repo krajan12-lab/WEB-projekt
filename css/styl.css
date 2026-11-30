@@ -23,7 +23,7 @@ div.drop {
     text-decoration: none;
     position: absolute;
     background-color: #FFFAF6;
-    border: solid 2px #3B3837;
+    border: 2px outset #3B3837;
 }
 
 ul.top {
