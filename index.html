@@ -7,8 +7,8 @@
 </head>
 <body>
 <ul class="top">
-    <li class="sanw">≡
-        <div class="drop">
+    <li class="sanw"><button onclick="myFunction()" class="dropbtn">≡</button>
+        <div id="myDropdown" class="dropdown-content">
             <ul class="drop">
                 <li class="drophere"><a href="#">Home</a></li>
                 <li class="drop"><a href="#">Top</a></li>
@@ -21,6 +21,25 @@
     <li class="top"><a href="#">Other</a></li>
     <li class="sign"><a href="#">Sign up</a></li>
 </ul>
+
+<script>
+    function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+    }
+
+    window.onclick = function(event) {
+        if (!event.target.matches('.dropbtn')) {
+            var dropdowns = document.getElementsByClassName("dropdown-content");
+            var i;
+            for (i = 0; i < dropdowns.length; i++) {
+                var openDropdown = dropdowns[i];
+                if (openDropdown.classList.contains('show')) {
+                    openDropdown.classList.remove('show');
+                }
+            }
+        }
+    }
+</script>
 
 <div class="con">
     <h1>Jan Kratochvíle</h1>
