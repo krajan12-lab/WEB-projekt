@@ -33,3 +33,16 @@ echo "Body: $point<br>";
 }
 echo "Poslední hodnota: " . $points[3]; //původně 4 což je mimo hranici pole
 ?>
+
+<h1>Úkol H</h1>
+
+<?php
+for ($i = 1; $i <= 10; $i++) {
+    for ($j = 1; $j <= 10; $j++) {
+        echo $i . " * " . $j . " = ";
+        $vys = $i * $j;
+        echo $vys . "<br>";
+    }
+    echo "<br>";
+}
+?>
